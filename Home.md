@@ -26,6 +26,8 @@ To add a new hotkey, simply follow these few steps:
 
 5. Lastly, click on "Create".
 
+![](https://im2.ezgif.com/tmp/ezgif-2-9c9d7b4154a1.gif)
+
 6. Your hotkey has been created and automatically saved.
 
 **Remove Hotkey**
