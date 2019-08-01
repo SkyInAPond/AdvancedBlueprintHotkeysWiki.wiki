@@ -6,6 +6,7 @@ Below are listed the basics for how to use the plugin.
 
 The Hotkey Editor is easily accessible from this icon in the toolbar:
 
+![](https://i.imgur.com/f2JWdTT.png)
 
 **Add new hotkey**
 
