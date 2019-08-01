@@ -14,11 +14,15 @@ To add a new hotkey, simply follow these few steps:
 
 1. With the editor open, click the "Add New +" button.
 
+![](https://im2.ezgif.com/tmp/ezgif-2-8e8206ce07d0.gif)
+
 2. Search for the function you desire to bind.
 
-3. Click on desired function.
+![](https://im2.ezgif.com/tmp/ezgif-2-fa0083a84407.gif)
 
-4. Click on the button saying "Click to select keys", hold the desired keys (order doesn't matter) and click the Enter key to confirm.
+3. Click on desired function. 4. Click on the button saying "Click to select keys", hold the desired keys (order doesn't matter) and click the Enter key to confirm.
+
+![](https://im2.ezgif.com/tmp/ezgif-2-0f68bb90d56f.gif)
 
 5. Lastly, click on "Create".
 
