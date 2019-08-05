@@ -38,11 +38,13 @@ Inside of the blueprint graph you are editing, simply hold down your bound keys 
 
 **Remove Hotkey**
 
-To remove an already existing hotkey, simply find it in the list in the Hotkey Editor
+To remove an already existing hotkey, simply:
 
-Hover over the row.
+1. Find it in the list in the Hotkey Editor
+2. Hover over the row.
+3. And click the red minus button that appears.
 
-And click the red minus button that appears.
+![](https://dl.dropbox.com/s/1hl73udp3i61y10/RemoveHoykey.gif)
 
 **Rebind Hotkey**
 
@@ -50,3 +52,5 @@ If you changed your mind about the keys and wish to change them, without having 
 
 Simply click on the hotkey's keys selector, hold the keys you wish to switch to, and click Enter to confirm the new keys.
 If you see the key selector flashing red, the newly selected keys are already in use on another hotkey. You need to change that hotkey's keys before you can proceed.
+
+![](https://dl.dropbox.com/s/eakqikjtpoben1h/ChangeHotkey.gif)
