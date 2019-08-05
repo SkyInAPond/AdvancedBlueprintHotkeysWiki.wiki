@@ -51,6 +51,6 @@ To remove an already existing hotkey, simply:
 If you changed your mind about the keys and wish to change them, without having to remove the binding and recreate a new one, you can quickly do so in the Hotkey Editor.
 
 Simply click on the hotkey's keys selector, hold the keys you wish to switch to, and click Enter to confirm the new keys.
-If you see the key selector flashing red, the newly selected combination of keys are already in use on another hotkey. You need to change that hotkey's keys before you can proceed.
+If you see the key selector flashing red, the newly selected combination of keys are already in use on another hotkey. You need to change **that** hotkey's keys before you can proceed.
 
 ![](https://dl.dropbox.com/s/eakqikjtpoben1h/ChangeHotkey.gif)
