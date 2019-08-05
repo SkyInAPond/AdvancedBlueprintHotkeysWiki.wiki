@@ -31,6 +31,7 @@ To add a new hotkey, simply follow these few steps:
 6. Your hotkey has been created and automatically saved.
 
 **Using a Hotkey**
+
 Inside of the blueprint graph you are editing, simply hold down your bound keys and click where you want your node to spawn!
 
 ![](https://dl.dropbox.com/s/viq27w0qwxjzjki/UseHotkey.gif)
