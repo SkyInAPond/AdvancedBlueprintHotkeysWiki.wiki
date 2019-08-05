@@ -14,21 +14,26 @@ To add a new hotkey, simply follow these few steps:
 
 1. With the editor open, click the "Add New +" button.
 
-![](https://im2.ezgif.com/tmp/ezgif-2-8e8206ce07d0.gif)
+![](https://dl.dropbox.com/s/8022ux5b5gac6r9/ClickAddNew.gif)
 
 2. Search for the function you desire to bind.
 
-![](https://im2.ezgif.com/tmp/ezgif-2-fa0083a84407.gif)
+![](https://dl.dropbox.com/s/62gu1ghj42iagwu/SearchFunction.gif)
 
 3. Click on desired function. 4. Click on the button saying "Click to select keys", hold the desired keys (order doesn't matter) and click the Enter key to confirm.
 
-![](https://im2.ezgif.com/tmp/ezgif-2-0f68bb90d56f.gif)
+![](https://dl.dropbox.com/s/fpw4ez70y4izh6g/SetKeys.gif)
 
 5. Lastly, click on "Create".
 
-![](https://im2.ezgif.com/tmp/ezgif-2-9c9d7b4154a1.gif)
+![](https://dl.dropbox.com/s/8ggmgab6o09la4b/ClickCreate.gif)
 
 6. Your hotkey has been created and automatically saved.
+
+**Using a Hotkey**
+Inside of the blueprint graph you are editing, simply hold down your bound keys and click where you want your node to spawn!
+
+![](https://dl.dropbox.com/s/viq27w0qwxjzjki/UseHotkey.gif)
 
 **Remove Hotkey**
 
