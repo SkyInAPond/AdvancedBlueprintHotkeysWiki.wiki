@@ -61,6 +61,6 @@ If you see the key selector flashing red, the newly selected combination of keys
 
 If your own hotkey collides with one of Unreals own default ones, you can remove the default as following:
 
-The defaults can be found in "Edit"->"Editor Preferences"->"Keyboard Shortcuts"->"Blueprint Editor - Spawn Nodes by chord". **Note: You need to first open up a blueprint window for these shortcuts to appear in the list** You cannot remove the bindings per se, but you can unbind them. Simply click on the red cross on each of the associated input fields.
+The defaults can be found in "Edit"->"Editor Preferences"->"Keyboard Shortcuts"->"Blueprint Editor - Spawn Nodes by chord". **Note: You need to first open up a blueprint window for this section to appear in the list** You cannot remove the bindings per se, but you can unbind them. Simply click on the red cross on each of the associated input fields.
 
 ![](https://dl.dropbox.com/s/58zzsj9d7ki3cj2/RemoveDefaultBinding.gif)
