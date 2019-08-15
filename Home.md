@@ -2,6 +2,8 @@ Welcome to the Unreal Advanced Blueprint Hotkeys wiki!
 
 Below are listed the basics for how to use the plugin.
 
+**Note: The editor has a few default keybindings to spawn nodes, if you want to bind an action to one of these keys it is recommended to unbind the default first. A guide on how to do this can be found further down on this page.**
+
 **Open Editor**
 
 The Hotkey Editor is easily accessible from this icon in the toolbar:
@@ -54,3 +56,11 @@ Simply click on the hotkey's keys selector, hold the keys you wish to switch to,
 If you see the key selector flashing red, the newly selected combination of keys are already in use on another hotkey. You need to change **that** hotkey's keys before you can proceed.
 
 ![](https://dl.dropbox.com/s/eakqikjtpoben1h/ChangeHotkey.gif)
+
+**Removing Default Keybindings**
+
+If your own hotkey collides with one of Unreals own default ones, you can remove the default as following:
+
+The defaults can be found in "Edit"->"Editor Preferences"->"Keyboard Shortcuts"->"Blueprint Spawn Nodes". You cannot remove the bindings per se, but you can unbind them. Simply click on the red cross on each of the associated input fields.
+
+![](https://dl.dropbox.com/s/58zzsj9d7ki3cj2/RemoveDefaultBinding.gif)
