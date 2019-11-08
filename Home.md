@@ -27,8 +27,6 @@ To add a new hotkey, simply follow these few steps:
 
 ![](https://dl.dropbox.com/s/0q9ka3mc9x5w28e/V2_AddBinding.gif)
 
-![](https://dl.dropbox.com/s/0q9ka3mc9x5w28e/V2_AddBinding.gif)
-
 1. With the editor open, click the "Add New +" button.
 
 2. Search for the function you desire to bind.
