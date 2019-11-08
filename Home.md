@@ -14,9 +14,9 @@ The Hotkey Editor is easily accessible from this icon in the toolbar:
 
 To add a new hotkey, simply follow these few steps:
 
-1. With the editor open, click the "Add New +" button.
+![](https://dl.dropbox.com/s/0q9ka3mc9x5w28e/V2_AddBinding.gif)
 
-![](https://dl.dropbox.com/s/8022ux5b5gac6r9/ClickAddNew.gif)
+1. With the editor open, click the "Add New +" button.
 
 2. Search for the function you desire to bind.
 
