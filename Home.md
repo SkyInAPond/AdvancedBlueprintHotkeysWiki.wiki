@@ -25,27 +25,25 @@ The Hotkey Editor is easily accessible from this icon in the toolbar:
 
 To add a new hotkey, simply follow these few steps:
 
-![](https://dl.dropbox.com/s/0q9ka3mc9x5w28e/V2_AddBinding.gif)
+![](https://dl.dropbox.com/s/tl9tjvk2bbcr0qb/V2_AddBinding_01.gif)
+
+![](https://dl.dropbox.com/s/syb0a2jsolreqfu/V2_AddBinding_02.gif)
 
 1. With the editor open, click the "Add New +" button.
 
-2. Search for the function you desire to bind.
+2. Right click and search for the functions you desire to bind.
 
-![](https://dl.dropbox.com/s/62gu1ghj42iagwu/SearchFunction.gif)
+3. Connect and place nodes however you want them. You can now also set default values!
 
-3. Click on desired function. 4. Click on the button saying "Click to select keys", hold the desired keys (order doesn't matter) and click the Enter key to confirm.
+4. Click on the button saying "Bind", enter a name for the binding then click "Accept". You are now prompted to choose your keys. Click the button that says "Click To Select Keys", hold the desired keys (order doesn't matter) and click the Enter key to confirm.
 
-![](https://dl.dropbox.com/s/fpw4ez70y4izh6g/SetKeys.gif)
-
-5. Lastly, click on "Create".
-
-![](https://dl.dropbox.com/s/8ggmgab6o09la4b/ClickCreate.gif)
+5. Lastly, click on "Accept".
 
 6. Your hotkey has been created and automatically saved.
 
 **Using a Hotkey**
 
-Inside of the blueprint graph you are editing, simply hold down your bound keys and click where you want your node to spawn!
+Inside of the blueprint graph you are editing, simply hold down your bound keys and click where you want your node or cluster of nodes to spawn!
 
 ![](https://dl.dropbox.com/s/viq27w0qwxjzjki/UseHotkey.gif)
 
