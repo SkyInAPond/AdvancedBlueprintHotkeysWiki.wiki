@@ -1,8 +1,19 @@
 Welcome to the Unreal Advanced Blueprint Hotkeys wiki!
 
-Below are listed the basics for how to use the plugin.
+Below are listed the basics for how to use the plugin. (This is for V2)
 
 **Note: The editor has a few default keybindings to spawn nodes, if you want to bind an action to one of these keys it is recommended to unbind the default first. A guide on how to do this can be found further down on this page.**
+
+**Note 2: IF you have already installed V1, make sure to save a local copy of the file "HotkeyBindings.ini" which can be found at in the following folder:
+
+EngineDirectory/Engine/Plugins/Marketplace/HotkeyEditor/Config
+
+Once you have saved this file, and updated to the latest version.
+Copy it to C:\Users\[YourUserName]\AppData\Roaming\UnrealEngine\Plugins\HotkeyEditor\Config
+
+This will make sure that your old bindings are converted properly to the new system! :)
+
+**How To Use The Editor**
 
 **Open Editor**
 
